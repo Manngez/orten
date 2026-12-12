@@ -75,6 +75,14 @@ const crossingPoint=(lines:GameState["crossingLines"])=>{
 
 export default function GameBoard({state}:{state:GameState}){
   const countries=[state.country,...state.unlockedCountries.filter(country=>country!==state.country)] as NordicCountry[];
+  const [portrait,setPortrait]=useState(()=>window.matchMedia("(max-width:760px) and (orientation:portrait)").matches);
+  useEffect(()=>{
+    const query=window.matchMedia("(max-width:760px) and (orientation:portrait)");
+    const update=()=>setPortrait(query.matches);
+    query.addEventListener("change",update);
+    return ()=>query.removeEventListener("change",update);
+  },[]);
+  const focusSweden=portrait && state.country==="sweden" && countries.length===1;
   const countryKey=countries.join("|"),defaultView=useMemo(()=>fitCountries(countries),[countryKey]);
   const [view,setView]=useState(defaultView),viewRef=useRef(defaultView),pointers=useRef(new Map<number,{x:number;y:number}>()),gesture=useRef<{distance:number;center:{x:number;y:number};view:{x:number;y:number;scale:number}}|null>(null),frame=useRef<number|null>(null),queuedView=useRef<typeof view|null>(null);
   const compactMap=countries.length>10;
@@ -114,7 +122,7 @@ export default function GameBoard({state}:{state:GameState}){
     setView(current=>{const scale=Math.min(MAX_ZOOM,Math.max(.65,current.scale*(event.deltaY>0?.9:1.1))),anchorX=(point.x-current.x)/current.scale,anchorY=(point.y-current.y)/current.scale,next={scale,x:point.x-anchorX*scale,y:point.y-anchorY*scale};viewRef.current=next;return next});
   };
   const zoomBy=(factor:number)=>setView(current=>{const scale=Math.min(MAX_ZOOM,Math.max(.65,current.scale*factor)),anchorX=(EUROPE_WIDTH/2-current.x)/current.scale,anchorY=(EUROPE_HEIGHT/2-current.y)/current.scale,next={scale,x:EUROPE_WIDTH/2-anchorX*scale,y:EUROPE_HEIGHT/2-anchorY*scale};viewRef.current=next;return next});
-  return <div className="board nordic-board"><svg viewBox={EUROPE_VIEWBOX} preserveAspectRatio="xMidYMid meet" onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={onPointerUp} onWheel={zoom}>
+  return <div className="board nordic-board"><svg viewBox={focusSweden?`${(EUROPE_WIDTH-600)/2} 0 600 ${EUROPE_HEIGHT}`:EUROPE_VIEWBOX} preserveAspectRatio="xMidYMid meet" onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={onPointerUp} onWheel={zoom}>
     <defs><filter id="lineGlow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="countryGlow"><feGaussianBlur stdDeviation="5" result="glow"/><feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#61b7b0" strokeOpacity=".08" strokeWidth=".6"/></pattern></defs>
     <rect width={EUROPE_WIDTH} height={EUROPE_HEIGHT} fill="#071b24"/><rect width={EUROPE_WIDTH} height={EUROPE_HEIGHT} fill="url(#grid)"/>
     <g transform={`translate(${view.x} ${view.y}) scale(${view.scale})`}>
