@@ -1,12 +1,82 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 :root{font-family:'DM Sans',system-ui,sans-serif;color:#e9eee9;background:#111e28}button{font-family:inherit}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #ffb25a;outline-offset:3px}
-.kamp-home{min-height:100dvh;max-width:1600px;margin:auto;padding:0 clamp(18px,4vw,70px);background:radial-gradient(circle at 42% 18%,#284d54 0,transparent 42%),#111e28;color:#ecf2eb;font-family:'DM Sans',system-ui,sans-serif}
-.kamp-header{height:90px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff24}.kamp-brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;letter-spacing:.14em;font-size:15px;font-weight:800}.kamp-brand-symbol{display:grid;place-items:center;width:33px;height:33px;border:2px solid #ffb25a;border-radius:50%;color:#ffb25a;font-size:24px;line-height:1}.kamp-header nav{display:flex;align-items:center;gap:26px}.kamp-header nav button{padding:9px 0;border:0;background:none;color:#c7d6d3;font-size:12px;font-weight:700}.kamp-header nav button:hover{color:#ffb25a}
-.kamp-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(340px,470px);align-items:center;gap:clamp(30px,6vw,105px);min-height:calc(100dvh - 150px);padding:32px 0}.kamp-story{position:relative;min-width:0}.kamp-kicker{display:flex;align-items:center;gap:10px;color:#ffb25a;font-size:11px;font-weight:800;letter-spacing:.19em}.kamp-kicker>span{width:8px;height:8px;border-radius:50%;background:#ffb25a}.kamp-kicker small{margin-left:auto;color:#91a7a9;font-size:10px}.kamp-story h1{position:relative;z-index:2;margin:26px 0 18px;font:700 clamp(58px,6.2vw,104px)/.94 'Space Grotesk',sans-serif;letter-spacing:-.075em}.kamp-story h1 em{color:#ffb25a;font-style:normal}.kamp-lead{max-width:470px;margin:0;color:#b5c8c6;font-size:clamp(16px,1.6vw,20px);line-height:1.45}
-.kamp-illustration{position:relative;height:clamp(240px,30vh,380px);margin:30px 0 10px;border:1px solid #8ccdc128;border-radius:180px 28px 28px 28px;overflow:hidden;background:radial-gradient(circle at 54% 48%,#416d6d5c,#153039 60%,#102832);box-shadow:inset 0 1px #ffffff23,0 30px 70px #0004}.kamp-illustration:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:34px 34px}.kamp-orbit{position:absolute;border:1px solid #9dbdb647;border-radius:50%;transform:rotate(-19deg)}.orbit-one{width:520px;height:260px;left:18%;top:9%}.orbit-two{width:340px;height:420px;left:33%;top:-18%}.kamp-illustration svg{position:absolute;inset:0;width:100%;height:100%}.kamp-pin{position:absolute;z-index:2;padding:7px 12px;border-radius:999px;background:#f4eee1;color:#21343b;font-size:11px;font-weight:800;box-shadow:0 4px 20px #0007}.pin-one{left:13%;top:17%}.pin-two{left:62%;top:44%}.pin-three{left:55%;bottom:10%}.kamp-compass{position:absolute;right:24px;top:25px;color:#96b8b3;text-align:center;font-size:13px;font-weight:800;line-height:1.1}
-.kamp-principles{display:flex;gap:22px;flex-wrap:wrap}.kamp-principles div{display:flex;gap:9px;align-items:center;color:#a7bfba;font-size:11px}.kamp-principles b{color:#ffb25a;font-family:'Space Grotesk'}.kamp-panel{padding:clamp(20px,2.4vw,34px);border:1px solid #ffffff24;border-radius:20px;background:#f3f0e6;color:#1a3036;box-shadow:0 35px 70px #030b1280}.kamp-panel-head{margin-bottom:22px}.kamp-panel-head>span,.kamp-field-label{color:#a56039;font-size:10px;font-weight:800;letter-spacing:.16em}.kamp-panel-head h2{margin:7px 0 5px;font:700 33px/1.07 'Space Grotesk';letter-spacing:-.05em}.kamp-panel-head p{margin:0;color:#66777a;font-size:12px}.kamp-modes{display:grid;gap:7px;margin:10px 0 20px}.kamp-modes button{display:grid;grid-template-columns:34px 1fr 16px;align-items:center;gap:10px;width:100%;min-height:57px;padding:9px 12px;border:1px solid #d7d9cf;border-radius:10px;background:#fffdf8;color:#20343a;text-align:left}.kamp-modes button.active{border:2px solid #ce7650;background:#fff7e8;box-shadow:0 3px 0 #e9c8a1}.kamp-modes button:hover{border-color:#ce7650}.kamp-modes b,.kamp-modes small{display:block}.kamp-modes b{font-size:13px}.kamp-modes small{margin-top:2px;color:#718083;font-size:10px;line-height:1.25}.kamp-modes i{color:#ba7454;font-style:normal}.mode-number{color:#bf7951;font:700 16px 'Space Grotesk'}.kamp-players-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}.kamp-stepper{display:flex;align-items:center;gap:9px;border:1px solid #d2d5ca;border-radius:9px;background:#fff}.kamp-stepper button{width:31px;height:30px;border:0;background:transparent;color:#a45d3d;font-size:20px}.kamp-stepper button:disabled{opacity:.35}.kamp-stepper b{min-width:15px;text-align:center;font-size:13px}.kamp-names{display:grid;grid-template-columns:1fr 1fr;gap:7px;max-height:150px;overflow:auto}.kamp-names label{display:flex;align-items:center;min-width:0;border:1px solid #d9dbd2;border-radius:9px;background:#fff}.kamp-names label span{display:grid;place-items:center;flex:0 0 28px;height:28px;margin:5px;border-radius:6px;color:#183038;font:800 11px 'Space Grotesk'}.kamp-names input{min-width:0;width:100%;padding:8px 4px;border:0;outline:0;background:transparent;color:#20383c;font-size:12px}.kamp-names input:focus{background:#fff8e9}.kamp-error{color:#b3293d;font-size:12px}.kamp-start{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:14px;padding:14px 18px;border:0;border-radius:10px;background:#c56e4b;color:white;font-size:14px;font-weight:800}.kamp-start:hover{background:#a85539}.kamp-start span{font-size:20px}.kamp-online{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:6px;padding:11px 18px;border:1px solid #d0d7cf;border-radius:10px;background:transparent;color:#314d51;font-size:12px;font-weight:700}.kamp-online:hover{background:#fff}.kamp-footer{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #ffffff24;padding:16px 0;color:#869d9f;font-size:9px;font-weight:800;letter-spacing:.17em}.kamp-rules{position:relative;width:min(480px,100%);max-height:85dvh;overflow:auto;padding:30px;border-radius:18px;background:#f3f0e6;color:#1a3036}.kamp-rules h2{font:700 34px 'Space Grotesk';margin:10px 0}.kamp-rules ol{padding-left:22px;line-height:1.5}.kamp-rules li{margin:14px 0;color:#53676a}.kamp-rules li b{color:#1a3036}.kamp-close{position:absolute;right:18px;top:14px;border:0;background:none;font-size:28px}
-/* The existing map and multiplayer engine use the same colors as the new shell. */
-.game-shell{background:#111e28}.topbar{background:#152b32;border-color:#ffffff20}.brand.compact{color:#f2eee3}.brand.compact .brand-mark{background:#ffb25a;border:0;color:#1a3036}.status-panel{background:#172d34;border-color:#ffffff19}.map-wrap{background:radial-gradient(circle at 50% 43%,#31575b,#142c34 70%)}.city-control form{border-radius:10px;overflow:hidden}.city-control form>button,.primary{background:#c56e4b}.mode-pill.race{border-color:#ffb25a;color:#ffb25a}.scoreboard>div.active{background:#27454b}.scoreboard strong,.turn-label{color:#ffb25a}.map-caption{border-radius:10px}.board svg{border-radius:12px}
-@media(max-width:900px){.kamp-layout{grid-template-columns:1fr;max-width:650px;margin:auto;gap:25px}.kamp-story h1{font-size:clamp(54px,11vw,82px)}.kamp-illustration{height:260px;margin:25px 0}.kamp-panel{width:100%}.kamp-header{height:70px}}
-@media(max-width:600px){.kamp-home{padding:0 16px}.kamp-header{height:58px}.kamp-brand{font-size:12px;gap:7px}.kamp-brand-symbol{width:26px;height:26px;font-size:18px}.kamp-header nav{gap:11px}.kamp-header nav button{font-size:10px}.kamp-layout{padding:28px 0}.kamp-story h1{margin:17px 0 12px;font-size:clamp(48px,12vw,67px)}.kamp-lead{font-size:15px}.kamp-illustration{height:185px;margin:20px 0}.kamp-principles{gap:7px 15px}.kamp-principles div{font-size:9px}.kamp-panel{padding:18px}.kamp-panel-head h2{font-size:28px}.kamp-footer{font-size:8px}.game-shell .topbar .brand.compact{font-size:8px}.game-shell .status-panel{background:#172d34}.game-shell .mobile-input{background:#172d34}.game-shell .map-wrap{background:radial-gradient(circle at center,#31575b,#142c34 75%)}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.atlas{--lime:#d4fe65;min-height:100dvh;background:radial-gradient(ellipse at 24% 40%,#144842,transparent 58%),#081b20;color:#f6faf3;padding:0 5vw 28px;font:500 16px/1.4 'DM Sans',system-ui,sans-serif}
+.atlas button{color:inherit;background:transparent;border:0;min-height:44px;font-weight:700;touch-action:manipulation}
+.atlas button:disabled{opacity:.35;cursor:default}
+.atlas header,.atlas-grid{max-width:1080px;margin:auto}
+.atlas header,.atlas header b,.atlas-count,.atlas-names label,.atlas-modes button{display:flex;align-items:center}
+.atlas header{justify-content:space-between;height:80px;border-bottom:1px solid #ffffff25}
+.atlas header b{letter-spacing:.1em;gap:8px;font-size:15px}
+.atlas header span{font-size:30px;color:var(--lime)}
+.atlas nav{display:flex;gap:20px;font-size:14px}
+.atlas nav button:hover,.atlas-online:hover{color:var(--lime)}
+.atlas-grid{display:grid;grid-template-columns:1fr minmax(390px,470px);align-items:center;gap:6%;padding:5vh 0}
+.atlas-intro small{font-size:11px;letter-spacing:.2em;color:#a6d9cd;font-weight:800}
+.atlas h1,.atlas h2{font-family:'Space Grotesk',system-ui,sans-serif;font-weight:700;letter-spacing:-.055em;line-height:1.04}
+.atlas h1{font-size:clamp(43px,5.3vw,76px);margin:18px 0 36px}
+.atlas em{color:var(--lime);font-style:normal}
+.route-art{width:100%;border-radius:24px;background:#08282670}
+.atlas-card,.atlas dialog{border:1px solid #ffffff26;border-radius:26px;background:#112c31;color:#f4fcfa;padding:30px;box-shadow:0 20px 60px #0003}
+.atlas h2{font-size:32px;margin:0 0 20px}
+.atlas-modes,.atlas-names{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.atlas-modes button,.atlas-names label,.atlas-count button{border:1px solid #375358;border-radius:13px;background:#0b2228;gap:10px;padding:0 13px}
+.atlas-modes button{min-height:58px;font-size:15px}
+.atlas-modes button[aria-pressed=true]{color:var(--lime);border-color:currentColor;background:#283f31}
+.atlas-modes svg{width:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.atlas p{margin:14px 0;color:#bad2d0;font-size:15px}
+.atlas-card>p:first-of-type{min-height:3em}
+.atlas p[role=alert]{color:#ffbca8}
+.atlas-count{border-top:1px solid #ffffff22;padding:14px 0 10px}
+.atlas-count b{margin-right:auto}
+.atlas-count button{font-size:23px;width:44px;padding:0}
+.atlas-count strong{width:38px;text-align:center}
+.atlas-names i{width:10px;height:10px;flex-shrink:0;border-radius:50%}
+.atlas-names input{background:none;min-width:0;width:100%;height:46px;color:white;font-size:16px;border:0}
+.atlas-names input::placeholder{color:#bed1cf}
+.atlas .atlas-start,.atlas .atlas-online{width:100%;border-radius:14px}
+.atlas .atlas-start{background:var(--lime);color:#11251f;margin-top:20px;font-size:18px;min-height:56px}
+.atlas .atlas-start:hover{background:#e2ff99}
+.atlas-start span{margin-left:10px}
+.atlas .atlas-online{font-size:14px;margin-top:6px}
+.atlas dialog{margin:auto;width:min(92%,460px);max-height:90dvh}
+.atlas dialog::backdrop{background:#000a}
+@media(max-width:820px){
+  .atlas{padding:0 4vw 16px}
+  .atlas header{height:56px;font-size:13px}
+  .atlas header b,.atlas nav{font-size:12px;gap:10px}
+  .atlas header span{font-size:23px}
+  .atlas-grid{display:block;max-width:510px;padding:0}
+  .atlas-intro{position:relative;overflow:hidden;padding:18px 0}
+  .atlas h1{font-size:clamp(25px,7vw,38px);margin:4px 0 0}
+  .atlas-intro small{font-size:9px}
+  .route-art{position:absolute;width:43%;top:50%;right:0;transform:translateY(-50%);background:none}
+  .route-art text{display:none}
+  .atlas-card{padding:16px 14px 6px;border-radius:20px}
+  .atlas h2{font-size:23px;margin-bottom:12px}
+  .atlas-modes button,.atlas-names label{padding:0 8px;gap:6px;font-size:clamp(12px,3.55vw,15px)}
+  .atlas-modes button{min-height:49px}
+  .atlas p{font-size:14px;margin:10px 0}
+  .atlas-count{padding:8px 0}
+  .atlas .atlas-start{margin-top:14px;min-height:51px}
+}
+@media(max-width:820px) and (max-height:680px){.atlas-intro{display:none}.atlas-grid{padding-top:10px}}
+.game-shell .city-control li{padding:0}
+.game-shell .city-control li button{display:flex;width:100%;justify-content:space-between;align-items:center;background:transparent;color:inherit;border:0;padding:10px 14px;min-height:46px}
+@media(max-width:760px){
+  .game-shell .mobile-game-summary small{font-size:9px;color:#a3c6c1}
+  .game-shell .mobile-game-summary strong,.game-shell .mobile-game-summary b{font:700 16px system-ui}
+  .game-shell .mobile-game-summary strong{color:#d4fe65}
+  .game-shell .mobile-game-summary .danger strong{color:#ff7878}
+  .game-shell .top-actions button{width:40px;height:42px}
+  .game-shell .city-control input{font-size:16px}
+  .game-shell .city-control form>button{width:54px;background:#d4fe65;color:#11251f}
+  .game-shell .city-control ul{max-height:min(34dvh,290px);overflow-y:auto;overscroll-behavior:contain}
+  .game-shell .mobile-input{background:#112c31}
+}
+@media(max-width:760px){
+  .game-shell .map-wrap .nordic-board svg{height:100%;width:100%;max-height:none;max-width:none}
+  .game-shell .map-tools button{width:44px;height:44px;border-radius:12px}
+  .game-shell .city-control input:focus{outline:none}
+  .game-shell .city-control form:focus-within{box-shadow:0 0 0 2px #d4fe65}
+  .game-shell .top-actions button{border-radius:11px}
+}
